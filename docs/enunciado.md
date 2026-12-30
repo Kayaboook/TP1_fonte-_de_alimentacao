@@ -21,3 +21,5 @@ Desenhar em KiCad o esquema e a placa de uma fonte regulada de 12 V em corrente 
 - Esquema em PDF, vista 3D, lista de materiais e ficheiros de fabrico, com furação com e sem metalização
 
 O exercício opcional do mesmo trabalho era uma [placa com nRF52840](https://github.com/Kayaboook/placa-nrf52840).
+
+Enunciado original: [enunciado-TP1.pdf](enunciado-TP1.pdf). É da autoria do docente Daniel Belo e está aqui com a sua autorização.
