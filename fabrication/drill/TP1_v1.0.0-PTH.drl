@@ -1,0 +1,96 @@
+M48
+; DRILL file KiCad 10.0.7-rc1 date 2026-10-31T23:47:23
+; FORMAT={-:-/ absolute / metric / decimal}
+; #@! TF.CreationDate,2026-10-31T23:47:23+00:00
+; #@! TF.GenerationSoftware,Kicad,Pcbnew,10.0.7-rc1
+; #@! TF.FileFunction,Plated,1,2,PTH
+FMAT,2
+METRIC
+; #@! TA.AperFunction,Plated,PTH,ViaDrill
+T1C0.300
+; #@! TA.AperFunction,Plated,PTH,ViaDrill
+T2C0.400
+; #@! TA.AperFunction,Plated,PTH,ViaDrill
+T3C0.600
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T4C0.800
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T5C1.100
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T6C1.350
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T7C1.400
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T8C2.000
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T9C2.500
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T10C3.000
+%
+G90
+G05
+T1
+X140.665Y-73.435
+T2
+X146.84Y-88.86
+X158.562Y-89.001
+T3
+X100.0Y-70.0
+X100.0Y-80.0
+X100.0Y-90.0
+X100.0Y-100.0
+X100.0Y-110.0
+X110.0Y-70.0
+X110.0Y-100.0
+X110.0Y-110.0
+X120.0Y-100.0
+X120.0Y-110.0
+X130.0Y-90.0
+X130.0Y-100.0
+X130.0Y-110.0
+X140.0Y-80.0
+X140.0Y-100.0
+X150.0Y-70.0
+X150.0Y-110.0
+X160.0Y-70.0
+X160.0Y-100.0
+X160.0Y-110.0
+X170.0Y-70.0
+X170.0Y-100.0
+X170.0Y-110.0
+X180.0Y-70.0
+X180.0Y-80.0
+X180.0Y-90.0
+X180.0Y-100.0
+X180.0Y-110.0
+T4
+X137.468Y-88.22
+X139.968Y-88.22
+T5
+X114.731Y-74.655
+X114.84Y-67.12
+X122.351Y-74.655
+X122.46Y-67.12
+X128.44Y-67.08
+X128.66Y-73.46
+X136.06Y-67.08
+X136.28Y-73.46
+X150.36Y-106.225
+X152.9Y-106.225
+X155.44Y-106.225
+T6
+X123.83Y-83.26
+X123.83Y-93.42
+T7
+X171.86Y-83.23
+X171.86Y-90.85
+T8
+X110.84Y-82.08
+X110.84Y-90.68
+T9
+X139.764Y-110.493
+X165.164Y-110.493
+T10
+X104.34Y-80.88
+X104.34Y-93.88
+M30

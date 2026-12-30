@@ -1,0 +1,21 @@
+### Footprint positions - created on 2026-10-31T23:49:54 ###
+### Printed by KiCad version 10.0.7-rc1
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                     Package                                                          PosX       PosY       Rot  Side
+C1        470uF/25V               CP_Radial_D6.3mm_P2.50mm                                     137.4676   -88.2200    0.0000  top
+C3        0.1uF                   C_1206_3216Metric                                            161.1350   -89.0600    0.0000  top
+C4        0.1uF                   C_1206_3216Metric                                            151.0000   -88.8600    0.0000  top
+D1        1N4007                  D_DO-41_SOD81_P7.62mm_Horizontal                             114.8400   -67.1200    0.0000  top
+D2        1N4007                  D_DO-41_SOD81_P7.62mm_Horizontal                             128.4400   -67.0800    0.0000  top
+D3        1N4007                  D_DO-41_SOD81_P7.62mm_Horizontal                             114.7314   -74.6549    0.0000  top
+D4        1N4007                  D_DO-41_SOD81_P7.62mm_Horizontal                             128.6600   -73.4600    0.0000  top
+D5        LED                     LED_0805_2012Metric                                          178.5500   -75.1550  -90.0000  top
+F1        Fuse                    Fuseholder_Cylinder-5x20mm_Bulgin_FX0457_Horizontal_Closed   123.8300   -83.2600  -90.0000  top
+H1        SK_104_25,4_STC_TO_220  SK104254STCTO220                                             139.7643  -110.4931    0.0000  top
+IC2       LM7812_TO220            TO-220-3_Vertical                                            155.4400  -106.2250  180.0000  top
+J1        4300.0104               43000104                                                     110.8400   -90.6800   90.0000  top
+J2        ~                       PhoenixContact_GMSTBA_2,5_2-G-7,62_1x02_P7.62mm_Horizontal   171.8600   -90.8500   90.0000  top
+R1        4k7                     R_0603_1608Metric                                            172.1200   -74.9150  -90.0000  top
+SW1       SW_SPDT                 SW_SPDT_PCM12                                                142.0000   -64.1550  180.0000  top
+## End

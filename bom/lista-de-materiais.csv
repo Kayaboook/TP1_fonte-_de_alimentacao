@@ -1,0 +1,12 @@
+"Id";"Designador";"Footprint";"Quantidade";"Designação";"Fornecedor e referência";
+1;"C1";"CP_Radial_D6.3mm_P2.50mm";1;"470uF/35V";;;
+2;"C3, C4";"C_1206_3216Metric";2;"0.1uF";;;
+3;"D1, D2, D3, D4";"D_DO-41_SOD81_P7.62mm_Horizontal";4;"1N4007";;;
+4;"D5";"LED_0805_2012Metric";1;"LED";;;
+5;"F1";"Fuseholder_Cylinder-5x20mm_Bulgin_FX0457_Horizontal_Closed";1;"Fuse";;;
+6;"H1";"SK104254STCTO220";1;"SK_104_25,4_STC_TO_220";;;
+7;"IC2";"TO-220-3_Vertical";1;"LM7812_TO220";;;
+8;"J1";"43000104";1;"4300.0104";;;
+9;"J2";"PhoenixContact_GMSTBA_2,5_2-G-7,62_1x02_P7.62mm_Horizontal";1;"~";;;
+10;"R1";"R_0603_1608Metric";1;"4k7";;;
+11;"SW1";"SW_SPDT_PCM12";1;"SW_SPDT";;;
